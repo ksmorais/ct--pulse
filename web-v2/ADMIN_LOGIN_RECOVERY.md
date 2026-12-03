@@ -1,7 +1,7 @@
 # CT Pulse — Recuperar acesso ao administrador (demonstração)
 
 Este procedimento se aplica somente ao projeto `ct-pulse` e à conta demonstrativa
-`admin@ctpulse.com`. Foi preparado para o problema de login do `ct-pulse-native-lab`.
+`admin@ctpulse.com`. Foi preparado para recuperar a conta administrativa compartilhada entre `ct-pulse-firestore-staging` e `ct-pulse-native-lab` antes da apresentação.
 
 ## Por que a senha nova do Render não funciona?
 
@@ -30,12 +30,12 @@ endpoint HTTP nem exige alteração do Render.
 
 ```powershell
 git fetch origin
-git switch --track origin/fix/ctpulse-demo-admin-recovery
+git switch --track origin/release/ctpulse-v2-apresentacao
 cd web-v2
 ```
 
 Se a branch já estiver no computador, use
-`git switch fix/ctpulse-demo-admin-recovery`.
+`git switch release/ctpulse-v2-apresentacao`.
 
 3. Configure em seu próprio terminal as variáveis de ambiente:
    - `FIREBASE_PROJECT_ID=ct-pulse`
