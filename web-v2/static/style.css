@@ -296,3 +296,31 @@ button.primary {
     flex: 1;
   }
 }
+
+/* Fechamento visual da apresentação acadêmica — legibilidade e transparência. */
+.demo-footnote {
+  display: inline-block;
+  max-width: 420px;
+  margin-top: 1.35rem;
+  padding: .75rem .9rem;
+  border-left: 3px solid var(--orange);
+  background: rgba(255,255,255,.08);
+  color: #f6e9ce !important;
+  font-size: .85rem;
+  line-height: 1.5;
+}
+.presentation-disclaimer {
+  margin: 0 0 1.35rem;
+  padding: .75rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #dedfd4;
+  background: #f9faf6;
+  color: #465c52;
+  line-height: 1.55;
+  font-size: .88rem;
+}
+.presentation-disclaimer strong { color: var(--green); }
+@media (max-width: 720px) {
+  .presentation-disclaimer { font-size: .82rem; margin-bottom: 1rem; }
+  .demo-footnote { max-width: 100%; }
+}

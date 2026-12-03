@@ -1,3 +1,5 @@
+> **Versão para apresentação acadêmica (2026):** para executar o CT Pulse com a base de demonstração persistida no Firebase e conferir os fluxos de administrador, professor e aluno, consulte [APRESENTACAO_FINAL.md](APRESENTACAO_FINAL.md). O modo de apresentação utiliza `start-presentation.sh` e **não cria uma base nova** caso o Firestore esteja indisponível. Pix, boleto e cartão são simulados; não utilize dados reais.
+
 # CT Pulse 2.0 — Web e celular
 
 Versão web responsiva do CT Pulse, baseada no escopo e na identidade visual do protótipo React Native existente. É um projeto separado, que pode ser adicionado à pasta `web-v2` do repositório original. Não substitui nem modifica automaticamente o App.js original.
